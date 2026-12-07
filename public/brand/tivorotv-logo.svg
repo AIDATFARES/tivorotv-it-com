@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="64" viewBox="0 0 270 64">
+  <g>
+  <rect width="64" height="64" rx="12" fill="#c42f40"/>
+  <rect x="14" y="16" width="30" height="8" rx="2" fill="#ffffff"/>
+  <rect x="25" y="16" width="8" height="32" rx="2" fill="#ffffff"/>
+  <path d="M40 34l12 7-12 7z" fill="#e6d3a3"/></g>
+  <text x="76" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#f3f1ea">Tivoro</text>
+  <rect x="186" y="17" width="54" height="30" rx="6" fill="#e6d3a3"/>
+  <text x="213" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0b1511">TV</text>
+</svg>

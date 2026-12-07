@@ -1,0 +1,54 @@
+/* TivoroTV design tokens: calm graphite, flat terracotta + teal accent, soft 6-10px corners */
+:root {
+  --bg: #0b1511;
+  --bg-2: #0f1b16;
+  --bg-3: #14241d;
+  --panel: #14241d;
+  --panel-2: #1a2e25;
+  --surface: rgba(26, 46, 37, 0.6);
+  --surface-2: rgba(31, 53, 43, 0.65);
+  --border: rgba(225, 232, 226, 0.12);
+  --border-strong: rgba(225, 232, 226, 0.24);
+
+  --text: #f3f1ea;
+  --text-2: #d3dbd5;
+  --muted: #a3b0a6;
+
+  --c1: #c42f40;        /* terracotta */
+  --c1-deep: #9c2230;
+  --c2: #e6d3a3;        /* teal */
+  --c3: #f0e4c4;
+  --c3-soft: #f5ecd2;
+  --ink: #070d0a;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff8a8a;
+  --warn: #fbbf24;
+
+  --grad: #c42f40;
+  --grad-warm: #e6d3a3;
+  --grad-text: linear-gradient(#e6d3a3, #e6d3a3);
+  --shadow: 0 10px 28px -18px rgba(0,0,0,0.8);
+  --glow: none;
+  --lift: 0 10px 24px -14px rgba(0,0,0,0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}
